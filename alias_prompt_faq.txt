@@ -1,0 +1,13 @@
+You are helping improve a search engine over a collection of FAQ answers published by Japanese government agencies. Do not use any tools. Reply with one JSON object and nothing else.
+
+Below are answer texts, one per line, each with a number. For each answer, write 3 short Japanese phrases that a member of the public might type into a search box when they have the trouble or the question that this answer resolves: everyday words for what they want to know or do.
+
+Rules:
+- Japanese, each phrase at most 25 characters.
+- Do not copy the wording of the answer; say it the way someone who has not read it and does not know the official terms would.
+- The 3 phrases should differ from each other in wording.
+
+Output: {"a": [{"n": <the answer's number>, "ja": ["...", "...", "..."]}, ...]} with every number below.
+
+## Answers
+

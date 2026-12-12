@@ -1,0 +1,105 @@
+{
+ "model": "intfloat/multilingual-e5-small",
+ "device_for_documents": "mps",
+ "dimension": 384,
+ "max_tokens": 512,
+ "model_megabytes_in_memory": 470.61504,
+ "query_prefix": "query: ",
+ "document_prefix": "passage: ",
+ "requests": {
+  "A": 150,
+  "B": 680
+ },
+ "plain": {
+  "families_recomputed_on_cpu": 0,
+  "families_truncated": 0,
+  "tokens_median": 112.0,
+  "index_build_seconds": 61.63919425010681,
+  "index_megabytes": 39.235584,
+  "ms_per_request_mean_mps": 19.416793319256413,
+  "ms_per_request_median_mps": 16.736438003135845,
+  "ms_per_request_mean_cpu": 13.466446082379827,
+  "ms_per_request_median_cpu": 13.078187505016103,
+  "A": {
+   "top1": 0.4666666666666667,
+   "top5": 0.7,
+   "mrr": 0.5680962858222923
+  },
+  "B": {
+   "top1": 0.31323529411764706,
+   "top5": 0.5264705882352941,
+   "mrr": 0.4117478849064315
+  },
+  "max_rss_megabytes_before_hybrid": 3636.871168,
+  "hybrid_half_half": {
+   "A": {
+    "top1": 0.62,
+    "top5": 0.8533333333333334,
+    "mrr": 0.7148740376851906
+   },
+   "B": {
+    "top1": 0.3397058823529412,
+    "top5": 0.611764705882353,
+    "mrr": 0.4603559550062209
+   }
+  },
+  "bm25_check": {
+   "A": {
+    "top1": 0.54,
+    "top5": 0.7333333333333333,
+    "mrr": 0.6339056394468578
+   },
+   "B": {
+    "top1": 0.2514705882352941,
+    "top5": 0.4985294117647059,
+    "mrr": 0.36742025753032115
+   }
+  }
+ },
+ "alias": {
+  "families_recomputed_on_cpu": 0,
+  "families_truncated": 0,
+  "tokens_median": 145.0,
+  "index_build_seconds": 75.65232110023499,
+  "index_megabytes": 39.235584,
+  "ms_per_request_mean_mps": 17.00000278890155,
+  "ms_per_request_median_mps": 16.821478988276795,
+  "ms_per_request_mean_cpu": 13.375785857570886,
+  "ms_per_request_median_cpu": 13.009624963160604,
+  "A": {
+   "top1": 0.5466666666666666,
+   "top5": 0.8533333333333334,
+   "mrr": 0.6830823652620243
+  },
+  "B": {
+   "top1": 0.4661764705882353,
+   "top5": 0.7338235294117647,
+   "mrr": 0.5897112079355199
+  },
+  "max_rss_megabytes_before_hybrid": 4797.15328,
+  "hybrid_half_half": {
+   "A": {
+    "top1": 0.7933333333333333,
+    "top5": 0.9733333333333334,
+    "mrr": 0.8686838830032104
+   },
+   "B": {
+    "top1": 0.5985294117647059,
+    "top5": 0.8764705882352941,
+    "mrr": 0.7227603165912481
+   }
+  },
+  "bm25_check": {
+   "A": {
+    "top1": 0.7133333333333334,
+    "top5": 0.9466666666666667,
+    "mrr": 0.8159462426722961
+   },
+   "B": {
+    "top1": 0.5411764705882353,
+    "top5": 0.8308823529411765,
+    "mrr": 0.6609391283370175
+   }
+  }
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "model": "cl-nagoya/ruri-v3-130m",
+ "device_for_documents": "mps",
+ "dimension": 512,
+ "max_tokens": 512,
+ "model_megabytes_in_memory": 528.562176,
+ "query_prefix": "検索クエリ: ",
+ "document_prefix": "検索文書: ",
+ "requests": {
+  "A": 150,
+  "B": 680
+ },
+ "plain": {
+  "families_recomputed_on_cpu": 14,
+  "families_truncated": 0,
+  "tokens_median": 99.0,
+  "index_build_seconds": 150.33910989761353,
+  "index_megabytes": 52.314112,
+  "ms_per_request_mean_mps": 34.245969565565616,
+  "ms_per_request_median_mps": 31.291249993955716,
+  "ms_per_request_mean_cpu": 41.61858712884048,
+  "ms_per_request_median_cpu": 41.15464599453844,
+  "A": {
+   "top1": 0.6266666666666667,
+   "top5": 0.8133333333333334,
+   "mrr": 0.7137112790084292
+  },
+  "B": {
+   "top1": 0.38823529411764707,
+   "top5": 0.6397058823529411,
+   "mrr": 0.5024972082961832
+  },
+  "max_rss_megabytes_before_hybrid": 4176.314368,
+  "hybrid_half_half": {
+   "A": {
+    "top1": 0.6466666666666666,
+    "top5": 0.8666666666666667,
+    "mrr": 0.7503335795729464
+   },
+   "B": {
+    "top1": 0.3720588235294118,
+    "top5": 0.6676470588235294,
+    "mrr": 0.5030891585076427
+   }
+  },
+  "bm25_check": {
+   "A": {
+    "top1": 0.54,
+    "top5": 0.7333333333333333,
+    "mrr": 0.6339056394468578
+   },
+   "B": {
+    "top1": 0.2514705882352941,
+    "top5": 0.4985294117647059,
+    "mrr": 0.36742025753032115
+   }
+  }
+ },
+ "alias": {
+  "families_recomputed_on_cpu": 18,
+  "families_truncated": 0,
+  "tokens_median": 124.0,
+  "index_build_seconds": 178.56801104545593,
+  "index_megabytes": 52.314112,
+  "ms_per_request_mean_mps": 31.667500630467117,
+  "ms_per_request_median_mps": 31.29520799848251,
+  "ms_per_request_mean_cpu": 41.580301554977375,
+  "ms_per_request_median_cpu": 40.69143801461905,
+  "A": {
+   "top1": 0.6933333333333334,
+   "top5": 0.9333333333333333,
+   "mrr": 0.7916823429125113
+  },
+  "B": {
+   "top1": 0.55,
+   "top5": 0.8411764705882353,
+   "mrr": 0.6773261625121212
+  },
+  "max_rss_megabytes_before_hybrid": 5103.714304,
+  "hybrid_half_half": {
+   "A": {
+    "top1": 0.82,
+    "top5": 0.9733333333333334,
+    "mrr": 0.8894752143281555
+   },
+   "B": {
+    "top1": 0.6455882352941177,
+    "top5": 0.9117647058823529,
+    "mrr": 0.757424932694894
+   }
+  },
+  "bm25_check": {
+   "A": {
+    "top1": 0.7133333333333334,
+    "top5": 0.9466666666666667,
+    "mrr": 0.8159462426722961
+   },
+   "B": {
+    "top1": 0.5411764705882353,
+    "top5": 0.8308823529411765,
+    "mrr": 0.6609391283370175
+   }
+  }
+ }
+}

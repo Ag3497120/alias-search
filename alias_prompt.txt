@@ -1,0 +1,13 @@
+You are helping improve a search engine over a catalog of software parts. Do not use any tools. Reply with one JSON object and nothing else.
+
+Below are parts, one per line: a number, the Japanese title, the English title, a summary, what it returns, and its search keywords. For each part, write 3 short Japanese phrases that a developer who does NOT know this part's name might type into a search box when they have the problem this part solves: everyday words for the trouble or the goal.
+
+Rules:
+- Japanese, each phrase at most 25 characters.
+- Do not copy the distinctive words of the title; say it the way someone outside the field would.
+- The 3 phrases should differ from each other in wording.
+
+Output: {"a": [{"n": <the part's number>, "ja": ["...", "...", "..."]}, ...]} with every number below.
+
+## Parts
+

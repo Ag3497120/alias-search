@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# files written by the reproduction recipe (data derived from JaGovFaqs-22k, aliases)
+reproduce/jagovfaqs/work/
+aliases.jsonl

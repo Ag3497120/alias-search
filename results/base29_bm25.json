@@ -1,0 +1,68 @@
+{
+ "BM25｜別名なし": {
+  "index_build_seconds": 0.10478782653808594,
+  "index_megabytes": 18.866348,
+  "A": {
+   "top1": 0.54,
+   "top5": 0.7333333333333333,
+   "mrr": 0.6339056394468578
+  },
+  "B": {
+   "top1": 0.2514705882352941,
+   "top5": 0.4985294117647059,
+   "mrr": 0.36741697684063546
+  },
+  "ms_per_request_mean": 1.4365864912726838,
+  "ms_per_request_median": 1.4702499902341515
+ },
+ "設定入りの検索（C0'）｜別名なし": {
+  "index_build_seconds": 0.10478782653808594,
+  "index_megabytes": 22.73944,
+  "A": {
+   "top1": 0.62,
+   "top5": 0.8266666666666667,
+   "mrr": 0.7043075303499943
+  },
+  "B": {
+   "top1": 0.31029411764705883,
+   "top5": 0.5367647058823529,
+   "mrr": 0.41699197575107305
+  },
+  "ms_per_request_mean": 1.9749045659541096,
+  "ms_per_request_median": 2.1435414673760533
+ },
+ "BM25｜全族に別名": {
+  "index_build_seconds": 0.23357415199279785,
+  "index_megabytes": 20.748964,
+  "A": {
+   "top1": 0.7133333333333334,
+   "top5": 0.9466666666666667,
+   "mrr": 0.8159462426722961
+  },
+  "B": {
+   "top1": 0.5411764705882353,
+   "top5": 0.8308823529411765,
+   "mrr": 0.6609391263601707
+  },
+  "ms_per_request_mean": 1.522594658133338,
+  "ms_per_request_median": 1.5636665048077703
+ },
+ "設定入りの検索（C0'）｜全族に別名": {
+  "index_build_seconds": 0.23357415199279785,
+  "index_megabytes": 24.622056,
+  "A": {
+   "top1": 0.76,
+   "top5": 0.9533333333333334,
+   "mrr": 0.8433299614514296
+  },
+  "B": {
+   "top1": 0.5558823529411765,
+   "top5": 0.8132352941176471,
+   "mrr": 0.6732428133355806
+  },
+  "ms_per_request_mean": 2.0222408253088013,
+  "ms_per_request_median": 2.1584795031230897
+ },
+ "process_max_rss_megabytes": 5502.173184,
+ "note": "the process also holds the whole structure file of this study; the index size is what the search itself needs"
+}
